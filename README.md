@@ -22,7 +22,7 @@
 
 ### `Founder` · `AI Systems Architect` · `Full-Stack Web Engineer`
 
-*Building [Apxero](https://apxero.dev) - Autonomous AI Employees for Businesses*
+*Building [Apxero Vaani](https://apxero.dev) - done-for-you AI voice agents for Indian businesses*
 
 *Engineering Search-Dominating Web Systems & Conversational AI at [Hikari Webworks](https://hikariwebworks.studio)*
 
@@ -45,7 +45,7 @@
 My work sits at the intersection of **autonomous AI agents, edge-rendered web performance, and real-world business operations.**
 
 - 🌸 Founder & Lead Architect @ **[Hikari Webworks](https://hikariwebworks.studio)** - Sub-second Next.js web applications, sub-500ms AI voice agents, and [3D/VR virtual walkthroughs](https://hikariwebworks.studio/services/3d-vr-walkthroughs).
-- ⚙️ Co-Founder @ **[Apxero](https://apxero.dev)** - Autonomous AI Employee infrastructure for service enterprises.
+- ⚙️ Co-Founder @ **[Apxero](https://apxero.dev)** - Apxero Vaani, a done-for-you AI voice agent for Indian businesses.
 - 🌿 Founder @ **Mridmani Organics** - Organic agri exports to international markets.
 - 🎓 B.Tech CSE (IoT) @ Siddhartha Institute of Technology & Sciences `'26`
 
@@ -74,18 +74,17 @@ Building high-converting digital assets and autonomous operations for enterprise
 </td>
 <td width="50%">
 
-### ⚙️ [Apxero](https://apxero.dev)
-**AI Employees for Businesses**
+### ⚙️ [Apxero Vaani](https://apxero.dev)
+**Done-for-you AI voice agent for Indian businesses**
 
-An autonomous platform designed to replace repetitive back-office operations with dedicated AI agents.
+Answers inbound calls 24x7 and runs consented AI phone screening calls for recruiters, in Hindi and English (Telugu in beta). We write the script, build it, test it and fine-tune it. You configure nothing.
 
-**Meet Artha** - Autonomous Financial & Operations AI:
-- 🧾 Automated Invoicing & Quotation Generation
-- 👥 Multi-Channel Client & Service Workflows
-- 💰 End-to-End Financial Reconciliation
-- 📊 Purchase Orders & Receipt Intelligence
+- 📞 Inbound call answering from approved answers, with handover to staff
+- 👥 AI phone screening of job applicants for staffing agencies
+- 🧪 20 test calls per language before go-live
+- 💰 From Rs 5,999 a month, no GST on top
 
-*One platform. Intelligent execution. Zero operational chaos.*
+*[apxero.dev](https://apxero.dev)*
 
 </td>
 </tr>
@@ -154,7 +153,7 @@ Tools & DevOps:
 ```
 ╭─────────────────────────────────────────────────────────────╮
 │  ► Scaling Hikari Webworks AI Voice & 3D WebXR solutions    │
-│  ► Engineering Apxero Autonomous AI Employee Workflows      │
+│  ► Building Apxero Vaani: done-for-you AI voice agents      │
 │  ► Sub-second Edge Performance & Core Web Vitals R&D        │
 ╰─────────────────────────────────────────────────────────────╯
 ```
